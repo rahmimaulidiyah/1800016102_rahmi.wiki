@@ -2,7 +2,6 @@
 
 ![C__xampp_htdocs_login_form_app_Views_user_form php - Sublime Text (UNREGISTERED) 07_07_2020 21_59_47](https://user-images.githubusercontent.com/62324818/86802236-ff5ef380-c09e-11ea-98b0-39616557611d.png)
 
-![C__xampp_htdocs_login_form_app_Views_user_form php - Sublime Text (UNREGISTERED) 07_07_2020 22_00_42](https://user-images.githubusercontent.com/62324818/86802241-0259e400-c09f-11ea-8694-a533b8a8bd3c.png)
 
 ![C__xampp_htdocs_login_form_app_Views_user_form php - Sublime Text (UNREGISTERED) 07_07_2020 22_01_39](https://user-images.githubusercontent.com/62324818/86802256-071e9800-c09f-11ea-9920-bbd8cf6769d6.png)
 

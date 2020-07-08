@@ -32,17 +32,19 @@ Langkah-langkah membuat FORM LOGIN:
 
 ![1](https://user-images.githubusercontent.com/62324818/86802593-6086c700-c09f-11ea-87e3-25353baf18a4.PNG)
 
-8. Berikut tampilan login form, memasukkan email dan password yang sudah di buat di dalam database.
-![Login Form - Google Chrome 07_07_2020 22_08_36](https://user-images.githubusercontent.com/62324818/86802758-86ac6700-c09f-11ea-9055-e14944b3cfa7.png)
-
-9. Berikut halaman di dalam login form yang sudah di buat
+8. Berikut tampilan login form, dan masukkan email dan password yang sudah di buat di dalam database.
+![Login Form - Google Chrome 07_07_2020 22_08_36](https://user-images.githubusercontent.com/62324818/86802758-86ac6700-c09f-11ea-9055-e14944b3cfa7.png
 
 ![Login Form - Google Chrome 07_07_2020 22_08_46](https://user-images.githubusercontent.com/62324818/86802783-8ca24800-c09f-11ea-9c49-f5ffeacbe82e.png)
 
+9. Berikut halaman di dalam login form yang sudah di buat
+
 ![Login Form - Google Chrome 07_07_2020 22_08_59](https://user-images.githubusercontent.com/62324818/86802789-8f9d3880-c09f-11ea-936d-016fa8df97a1.png)
+
 
 ![Login Form - Google Chrome 07_07_2020 22_09_09](https://user-images.githubusercontent.com/62324818/86802810-94fa8300-c09f-11ea-9921-a3a37c1d33ec.png)
 
+10. Tampilan jika password atau email yang di masukkan salah.
 ![Login Form - Google Chrome 07_07_2020 22_09_21](https://user-images.githubusercontent.com/62324818/86802815-96c44680-c09f-11ea-8dcc-c0246c0a75fb.png)
 
 
